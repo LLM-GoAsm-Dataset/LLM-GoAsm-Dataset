@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this dataset or code, please cite it as below."
+title: "LLM-GoAsm: a dataset for LLM authorship attribution of compiled Go code"
+type: dataset
+authors:
+  - name: "The LLM-GoAsm-Dataset authors"
+repository-code: "https://github.com/LLM-GoAsm-Dataset/LLM-GoAsm-Dataset"
+url: "https://github.com/LLM-GoAsm-Dataset/LLM-GoAsm-Dataset"
+version: "2.0"
+license: CC-BY-4.0
+keywords:
+  - authorship attribution
+  - large language models
+  - Go
+  - assembly
+  - stylometry

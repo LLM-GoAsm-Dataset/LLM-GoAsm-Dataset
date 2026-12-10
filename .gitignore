@@ -1,0 +1,22 @@
+# Dataset (download from the GitHub release, see README.md)
+datasets/
+
+# Dataset generation: API key and intermediate outputs
+secrets.json
+generation/results/
+generation/tmp/
+
+# Training and evaluation outputs
+training/mlruns/
+training/saved_models/
+training/results/
+fusion/results/
+
+# Python / editor
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+.vscode/
+.DS_Store

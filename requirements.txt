@@ -1,0 +1,21 @@
+# Tested with Python 3.12 and CUDA 12.8 (PyTorch wheel: --index-url https://download.pytorch.org/whl/cu128).
+torch==2.9.1
+transformers==5.5.4
+peft==0.19.1
+accelerate==1.16.0
+safetensors==0.7.0
+numpy==2.4.4
+pandas==2.3.3
+scipy==1.17.1
+scikit-learn==1.8.0
+xgboost==3.2.0
+mlflow-skinny==3.11.1
+matplotlib==3.11.2
+joblib==1.6.0
+tqdm==4.67.3
+pyyaml==6.0.4
+
+# Optional: Qwen3-4B is configured for Flash Attention 2 (install separately,
+# it must match the local CUDA / PyTorch build):
+#   pip install flash-attn --no-build-isolation
+# The dataset-generation notebooks additionally need openai and tiktoken.
