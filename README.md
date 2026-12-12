@@ -6,7 +6,7 @@ A dataset and code for attributing compiled Go code to the large language model 
     <img src="assets/LLM-GoAsm-Logo.png" alt="LLM GoAsm Dataset Logo" width="400px" />
 </p>
 
-This repository accompanies the paper *Behind The Assembly Line: Detecting LLM Authorship in Compiled Go Code*. It contains the dataset, the notebooks that generated it, and the training and evaluation code behind the paper's results.
+This repository accompanies the paper *Behind The Assembly Line: Detecting LLM Authorship in Compiled Go Binaries*. It contains the dataset, the notebooks that generated it, and the training and evaluation code behind the paper's results.
 
 ## Abstract
 
